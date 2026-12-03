@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+**/.env
+!**/.env.example
+
+# Firebase & credential JSONs
+*firebase-adminsdk*.json
+*service-account*.json
+*serviceAccount*.json
+credentials.json
+*.pem
+*.key
+
+# Temporary / local helper files
+Captura de pantalla*.png
+Import the functions you need from.txt
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
